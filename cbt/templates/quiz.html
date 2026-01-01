@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CBT</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: #f5f7fa url('/static/logo.png') no-repeat center;
+      background-size: 300px;
+      background-attachment: fixed;
+    }
+
+    .card {
+      border: none;
+      border-radius: 16px;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<div class="container mt-3">
+  <div class="d-flex justify-content-between align-items-center">
+
+    <!-- Question Counter -->
+    <span class="badge bg-primary fs-6 px-3 py-2 rounded-pill">
+      Question {{ index }} / {{ total }}
+    </span>
+
+    <!-- Timer -->
+    <span class="badge bg-danger fs-6 px-3 py-2 rounded-pill d-flex align-items-center gap-2">
+      ⏱ <span id="timer"></span>
+    </span>
+
+  </div>
+</div>
+
+<!-- ===== QUESTION CARD ===== -->
+<div class="container mt-3">
+  <div class="card shadow-sm p-4">
+
+    <h5 class="fw-bold mb-4">
+      {{ question.question }}
+    </h5>
+
+    <form method="POST">
+      {% for opt in question.options %}
+        <div class="form-check mb-3">
+          <input
+            class="form-check-input"
+            type="radio"
+            name="option"
+            value="{{ opt }}"
+            required
+          >
+          <label class="form-check-label fs-6">
+            {{ opt }}
+          </label>
+        </div>
+      {% endfor %}
+
+      <button class="btn btn-primary mt-3 px-4">
+        Next
+      </button>
+    </form>
+
+  </div>
+</div>
+
+<!-- ===== TIMER SCRIPT ===== -->
+<script>
+(function () {
+
+  let remaining = parseInt("{{ remaining }}", 10);
+
+  const timerEl = document.getElementById("timer");
+
+  if (!timerEl) {
+    alert("Timer element not found");
+    return;
+  }
+
+  function tick() {
+    console.log("Tick:", remaining);
+
+    let m = Math.floor(remaining / 60);
+    let s = remaining % 60;
+
+    timerEl.innerText =
+      m + ":" + (s < 10 ? "0" : "") + s;
+
+    if (remaining <= 0) {
+      alert("Time up");
+      window.location.href = "/result";
+      return;
+    }
+
+    remaining--;
+  }
+
+  tick();
+  setInterval(tick, 1000);
+
+})();
+</script>
+
+</body>
+</html>

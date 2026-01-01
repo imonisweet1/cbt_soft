@@ -1,0 +1,107 @@
+[
+  {
+    "question": "Which inequality symbol represents \"greater than or equal to\"?",
+    "options": ["<", "≤", "≥", ">"],
+    "answer": "≥"
+  },
+  {
+    "question": "Solve for x: 5x - 3 ≤ 12",
+    "options": ["x ≤ 3", "x ≤ 4", "x ≥ 3", "x ≥ 4"],
+    "answer": "x ≤ 3"
+  },
+  {
+    "question": "If -3x > 9, then x is:",
+    "options": ["x > -3", "x < -3", "x > 3", "x < 3"],
+    "answer": "x < 3"
+  },
+  {
+    "question": "What happens when an inequality is multiplied by a negative number?",
+    "options": [
+      "Nothing changes",
+      "The inequality sign flips",
+      "The inequality becomes an equation",
+      "The inequality sign remains the same"
+    ],
+    "answer": "The inequality sign flips"
+  },
+  {
+    "question": "The solution set of 2x + 1 > 5 is:",
+    "options": ["x > 2", "x < 2", "x > 3", "x < 3"],
+    "answer": "x > 2"
+  },
+  {
+    "question": "Solve for x: 4x - 2 ≥ 10",
+    "options": ["x ≥ 3", "x ≤ 3", "x > 2", "x < 2"],
+    "answer": "x ≥ 3"
+  },
+  {
+    "question": "Which inequality is equivalent to x - 4 > 5?",
+    "options": ["x > 1", "x < 9", "x > 9", "x = 9"],
+    "answer": "x > 9"
+  },
+  {
+    "question": "Solve for x: 3x - 1 ≤ 2x + 5",
+    "options": ["x ≥ 6", "x ≤ 6", "x > 6", "x < 6"],
+    "answer": "x ≤ 6"
+  },
+  {
+    "question": "Which of the numbers satisfies the inequality 2x - 3 < 5?",
+    "options": ["x = 3", "x = 4", "x = 2", "x = 5"],
+    "answer": "x = 2"
+  },
+  {
+    "question": "Solve for x: 4x + 7 ≥ 15",
+    "options": ["x ≥ 2", "x ≤ 2", "x ≥ 4", "x ≤ 4"],
+    "answer": "x ≥ 2"
+  },
+  {
+    "question": "A number is at least 10. Which inequality represents this?",
+    "options": ["x > 10", "x < 10", "x ≤ 10", "x ≥ 10"],
+    "answer": "x ≥ 10"
+  },
+  {
+    "question": "David’s age is at most 18. Which inequality represents his age?",
+    "options": ["x > 18", "x ≥ 18", "x ≤ 18", "x < 18"],
+    "answer": "x ≤ 18"
+  },
+  {
+    "question": "The sum of a number and 5 is less than 12. Which inequality represents this?",
+    "options": ["x + 5 < 12", "x + 5 > 12", "x + 5 ≤ 17", "x + 5 ≥ 17"],
+    "answer": "x + 5 < 12"
+  },
+  {
+    "question": "A store sells 2 kg bags of rice for $8 each. If a customer spends no more than $40, which inequality represents the situation?",
+    "options": ["8x > 40", "8x ≤ 40", "8x ≥ 40", "8x < 40"],
+    "answer": "8x ≤ 40"
+  },
+  {
+    "question": "A rectangle's perimeter is at least 20 cm. Which inequality represents this?",
+    "options": ["2l + 2w ≤ 20", "2l + 2w > 20", "2l + 2w ≥ 20", "2l + 2w < 20"],
+    "answer": "2l + 2w ≥ 20"
+  },
+  {
+    "question": "Simplify 3x / 6x",
+    "options": ["1/2", "3/6", "2/3", "1/3"],
+    "answer": "1/2"
+  },
+  {
+    "question": "Find the least common denominator (LCD) of 5/x and 7/(x + 2)",
+    "options": ["x(x + 2)", "x + 2", "x - 2", "x"],
+    "answer": "x(x + 2)"
+  },
+  {
+    "question": "Solve for x: 6/x = 3",
+    "options": ["2", "3", "6", "12"],
+    "answer": "2"
+  },
+  {
+    "question": "Which of the following is NOT an algebraic fraction?",
+    "options": ["x / (x + 3)", "4 / (x - 1)", "5", "(x + 2) / (x - 2)"],
+    "answer": "5"
+  },
+  {
+    "question": "Solve for x: 2/x = 3/4",
+    "options": ["8/3", "3/8", "1", "0"],
+    "answer": "8/3"
+  }
+]
